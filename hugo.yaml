@@ -39,7 +39,7 @@ menu:
       url: /projects/
       weight: 25
 params:
-  description: "Cybersecurity student writing about CTFs, labs."
+  description: "Cybersecurity student focused on reverse engineering, binary exploitation and malware analysis. I write about CTFs, labs and projects."
   ShowReadingTime: true
   disableSpecial1stPost: true
   ShowToc: true
@@ -48,7 +48,7 @@ params:
   ShowPostNavLinks: true
   homeInfoParams:
     Title: "Hi there"
-    Content: "Cybersecurity student focused on offensive security. I write about CTFs, labs."
+    Content: "Cybersecurity student focused on reverse engineering, binary exploitation and malware analysis. I write about CTFs, labs and projects."
   socialIcons:
     - name: github
       url: "https://github.com/kassemfrache-sec"
