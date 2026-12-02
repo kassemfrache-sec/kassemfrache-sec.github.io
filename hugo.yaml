@@ -1,6 +1,18 @@
 baseURL: "https://kassemfrache-sec.github.io/"
 locale: "en-US"
-title: "Security Notes"
+title: "Kassemfrache-sec"
 theme: "PaperMod"
+mainsections: ["posts", "writeups"]
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: writeups
+      name: Writeups
+      url: /writeups/
+      weight: 20
 params:
   ShowReadingTime: true
+  disableSpecial1stPost: true
