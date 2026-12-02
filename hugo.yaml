@@ -1,0 +1,6 @@
+baseURL: "https://kassemfrache-sec.github.io/"
+locale: "en-US"
+title: "Security Notes"
+theme: "PaperMod"
+params:
+  ShowReadingTime: true
