@@ -3,6 +3,11 @@ locale: "en-US"
 title: "Kassemfrache-sec"
 theme: "PaperMod"
 mainsections: ["posts", "writeups"]
+outputs:
+home:
+  - HTML
+  - RSS
+  - JSON
 menu:
   main:
     - identifier: posts
@@ -13,6 +18,37 @@ menu:
       name: Writeups
       url: /writeups/
       weight: 20
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 30
+    - identifier: archives
+      name: Archives
+      url: /archives/
+      weight: 40
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 50
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 60
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 25
 params:
+  description: "Cybersecurity student writing about CTFs, labs."
   ShowReadingTime: true
   disableSpecial1stPost: true
+  ShowToc: true
+  ShowCodeCopyButtons: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  homeInfoParams:
+    Title: "Hi there"
+    Content: "Cybersecurity student focused on offensive security. I write about CTFs, labs."
+  socialIcons:
+    - name: github
+      url: "https://github.com/kassemfrache-sec"
