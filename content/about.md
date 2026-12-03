@@ -1,7 +1,7 @@
 ---
 title: "About"
 draft: false
-description: "Cybersecurity student focused on reverse engineering and exploit development"
+description: "Cybersecurity student focused on reverse engineering and exploit development and trying to learn in-depth offsec technical skills and deepen my understanding of the process of analysis."
 ---
 
 I'm a cybersecurity student focused on offensive security, with a particular interest in how software behaves at the lowest level: what the CPU actually executes, how memory is laid out, and where assumptions in that layer break down.
@@ -23,7 +23,7 @@ Everything here is practical and hands-on. I do my analysis and exploitation wor
 
 ## Tools
 
-[Add the tools you actually use, for example Ghidra, GDB, x64dbg.]
+I use IDA, Ghidra when needed for asm/C source code and binary inspection, GDB, x64dbg also some Windows binary inspection tools.
 
 ## Get in touch
 

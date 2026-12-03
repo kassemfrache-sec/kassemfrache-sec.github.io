@@ -1,6 +1,7 @@
 baseURL: "https://kassemfrache-sec.github.io/"
 locale: "en-US"
 title: "Kassemfrache-sec"
+copyright: "© 2026 Kassemfrache-sec"
 theme: "PaperMod"
 mainsections: ["posts", "writeups"]
 outputs:
@@ -42,13 +43,18 @@ params:
   description: "Cybersecurity student focused on reverse engineering, binary exploitation and malware analysis. I write about CTFs, labs and projects."
   ShowReadingTime: true
   disableSpecial1stPost: true
+  env: production
+  images: ["images/cover.png"]
+  ShowShareButtons: true
   ShowToc: true
   ShowCodeCopyButtons: true
   ShowBreadCrumbs: true
   ShowPostNavLinks: true
   homeInfoParams:
-    Title: "Hi there"
-    Content: "Cybersecurity student focused on reverse engineering, binary exploitation and malware analysis. I write about CTFs, labs and projects."
+    Title: "Welcome, to my blog!"
+    Content: "I'm a Cybersecurity student focused on reverse engineering, binary exploitation and malware analysis. I write about CTFs, labs and projects, built and made by hand and knowlodege, This is where I explain what I learn."
   socialIcons:
     - name: github
       url: "https://github.com/kassemfrache-sec"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/kassem-frache-78346a369"
