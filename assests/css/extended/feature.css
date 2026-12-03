@@ -1,0 +1,8 @@
+.post-content ul ul,
+.post-content ol ol,
+.post-content ul ol,
+.post-content ol ul {
+  border-left: 1px solid var(--tertiary);
+  margin-left: 0.4em;
+  padding-left: 1.2em;
+}
