@@ -1,4 +1,4 @@
 ---
 title: "Projects"
-description: "Things I've built while learning offensive security"
+description: "Things I build while learning offensive security"
 ---

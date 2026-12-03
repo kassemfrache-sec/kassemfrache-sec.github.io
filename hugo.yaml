@@ -3,7 +3,7 @@ locale: "en-US"
 title: "Kassemfrache-sec"
 copyright: "© 2026 Kassemfrache-sec"
 theme: "PaperMod"
-mainsections: ["posts", "writeups"]
+mainsections: ["posts"]
 outputs:
 home:
   - HTML
