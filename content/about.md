@@ -23,7 +23,10 @@ Everything here is practical and hands-on. I do my analysis and exploitation wor
 
 ## Tools
 
-I use IDA, Ghidra when needed for asm/C source code and binary inspection, GDB, x64dbg also some Windows binary inspection tools.
+I use IDA, Ghidra when needed for asm/C source code and binary inspection, GDB, x64dbg also some Windows binary inspection tools, WinDbg.
+
+Python, C, Asm well Python for exploit dev the rest is good to have to be able to read debugger and disassembler output, Kali Linux (Auditing), FlareVM (in-depth Malware analysis, binary's, etc)
+Remnux (Network inspection analysis tool) all in an isolated network of course.
 
 ## Get in touch
 
